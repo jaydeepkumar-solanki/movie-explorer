@@ -7,7 +7,7 @@ function MovieDetail() {
 
   useEffect(()=>{
     async function getMovie(){
-        const res = await fetch(`http://www.omdbapi.com/?apikey=af9e3c3c&i=${id}`);
+        const res = await fetch(`https://www.omdbapi.com/?apikey=af9e3c3c&i=${id}`);
         const data = await res.json();
         console.log(data);
         SetMovie(data);
