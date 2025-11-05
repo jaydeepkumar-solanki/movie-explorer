@@ -5,6 +5,7 @@ function MovieDetail() {
   const {id} = useParams();
   const [movie,SetMovie] = useState(null);
 
+  // useEffect function
   useEffect(()=>{
     async function getMovie(){
         const res = await fetch(`https://www.omdbapi.com/?apikey=af9e3c3c&i=${id}`);
